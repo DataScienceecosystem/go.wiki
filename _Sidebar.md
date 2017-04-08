@@ -1,26 +1,26 @@
->Home
+>## Home
 * [Home](https://github.com/DataScienceecosystem/go/wiki)  
->Statistics
+>## Statistics
 * Books
 * Software tools
 * Videos
->Machine Learning
+>## Machine Learning
 * Books
 * Software tools
 * Videos
->Distributed computing
+>## Distributed computing
 * Books
 * Software tools
 * Videos
->Mathematics
+>## Mathematics
 * Books
 * Software tools
 * Videos
->Data Analysis
+>## Data Analysis
 * Books
 * Software tools
 * Videos
->Data Visualization
+>## Data Visualization
 * Books
 * Software tools
 * Videos
