@@ -1,9 +1,5 @@
 >Home
 * [Home](https://github.com/DataScienceecosystem/go/wiki)  
->Data Mining
-* Books
-* Software Tools
-* Videos
 >Statistics
 * Books
 * Software tools
@@ -16,4 +12,15 @@
 * Books
 * Software tools
 * Videos
-
+>Mathematics
+* Books
+* Software tools
+* Videos
+Data Analysis
+* Books
+* Software tools
+* Videos
+Data Visualization
+* Books
+* Software tools
+* Videos
