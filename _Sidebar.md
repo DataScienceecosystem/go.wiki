@@ -24,3 +24,16 @@
 * Books
 * Software tools
 * Videos
+>### Python
+* Books
+* Software tools
+* Videos
+>### R Language
+* Books
+* Software tools
+* Videos
+>### Go Lang
+* Books
+* Software tools
+* Videos
+>###Resources 
