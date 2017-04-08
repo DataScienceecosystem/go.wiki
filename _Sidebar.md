@@ -1,5 +1,19 @@
->HOME
-* Home  
+>Home
+* [Home](https://github.com/DataScienceecosystem/go/wiki)  
 >Data Mining
-* data1
-* Data2
+* Books
+* Software Tools
+* Videos
+>Statistics
+* Books
+* Software tools
+* Videos
+>Machine Learning
+* Books
+* Software tools
+* Videos
+>Distributed computing
+* Books
+* Software tools
+* Videos
+
