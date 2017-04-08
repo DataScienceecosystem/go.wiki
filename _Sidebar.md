@@ -16,11 +16,11 @@
 * Books
 * Software tools
 * Videos
-Data Analysis
+>Data Analysis
 * Books
 * Software tools
 * Videos
-Data Visualization
+>Data Visualization
 * Books
 * Software tools
 * Videos
