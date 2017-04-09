@@ -32,4 +32,18 @@ In this article, Alex have the following point
 * Business decisions and/or changes are made based on the results
 * Repeat the process to solve a new problem  
 Here is a diagram representing a simpler version of this process.
-![Data Process](https://github.com/DataScienceecosystem/go/blob/master/data_visualization_process_v1.png)
+![Data Process](https://github.com/DataScienceecosystem/go/blob/master/data_visualization_process_v1.png)  
+## Ability of Data Scientist 
+* Customize the approach and solution to the specific problem at hand in order to maximize results, including the ability to write new algorithms and/or significantly modify the existing ones, as needed
+* Access and query many different databases and data sources (RDBMS, NoSQL, NewSQL), as well as integrate the data into an analytics-driven data source (e.g., OLAP, warehouse, data lake, …)
+* Find and choose the optimal data sources and data features (variables), including creating new ones as needed (feature engineering)
+* Understand all statistical, programming, and library/package options available, and select the best
+* Ensure data has high integrity (good data), quality (the right data), and is in optimal form and condition to guarantee accurate, reliable, and statistically significant results
+* Avoid the issues associated with garbage in equals garbage out
+* Select and implement the best tooling, algorithms, frameworks, languages, and technologies to maximize results and scale as needed
+* Choose the correct performance metrics and apply the appropriate techniques in order to maximize performance
+* Discover ways to leverage the data to achieve business goals without guidance and/or deliverables being dictated from the top down, i.e., the data scientist as the idea person
+* Work cross-functionally, effectively, and in collaboration with all company departments and groups
+* Distinguish good from bad results, and thus mitigate the potential risks and financial losses that can come from erroneous conclusions and subsequent decisions
+* Understand product (or service) customers and/or users, and create ideas and solutions with them in mind  
+
