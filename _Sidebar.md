@@ -7,6 +7,7 @@
 >### Machine Learning
 * Books
 * Software tools
+* [Online Classes](https://github.com/DataScienceecosystem/go/wiki/Machine-Learning-classes)
 * Videos
 >### Distributed computing
 * Books
