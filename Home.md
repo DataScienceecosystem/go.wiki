@@ -3,7 +3,7 @@
 Welcome the data science ecosystem. What is data science? Here is a list of answer.
 * Discuss from [Quora](https://www.quora.com/What-is-data-science)  
 * Alex Castrounis [What Is Data Science, and What Does a Data Scientist Do?](http://www.kdnuggets.com/2017/03/data-science-data-scientist-do.html)
-In this article, Alex have the following point
+In this article, Alex have the following viewpoints
 ## Data scientist’s level of experience and knowledge   
 ![Data Scientist experience and knowledge ](https://github.com/DataScienceecosystem/go/blob/master/data-science-disciplines.png)
 ## Data Science Goals and Deliverables  
